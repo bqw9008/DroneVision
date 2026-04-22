@@ -1,0 +1,86 @@
+# IDE/editor metadata
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Frontend dependencies and build outputs
+node_modules/
+dist/
+build/
+.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Third-party source checkouts installed separately
+mmyolo/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*secret*
+*token*
+*credential*
+
+# Datasets and downloaded archives
+datasets/
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+
+# Training outputs, checkpoints, and model artifacts
+work_dirs/
+*.pth
+*.pt
+*.onnx
+*.engine
+*.ckpt
+*.pkl
+
+# Runtime outputs and logs
+system/runtime/
+system/backend/runtime/
+*.log
+logs/
+runtime/
+
+# Generated experiment artifacts that are not required to run the project
+experiments/metrics/
+experiments/visualizations/
+baseline/checkpoints/
+baseline/demo_results/
+baseline/inference_screenshots/
+baseline/test_inputs/
+
+# Paper, thesis, and presentation materials
+paper_materials/
+presentation/
+
+# Local setup records and generated checks
+env_setup/__pycache__/
+env_setup/ENV_SETUP_LOG.md
+env_setup/result.png
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini

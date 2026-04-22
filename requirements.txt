@@ -1,0 +1,15 @@
+# Python runtime and experiment dependencies.
+# Install PyTorch with the CUDA wheel index that matches your machine, for example:
+# pip install torch==2.0.1 torchvision==0.15.2 torchaudio==2.0.2 --index-url https://download.pytorch.org/whl/cu118
+
+numpy==1.26.4
+opencv-python
+
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+python-multipart==0.0.9
+
+mmengine==0.10.7
+mmcv>=2.0.0rc4,<2.1.0
+mmdet>=3.0.0,<4.0.0
+mmyolo==0.6.0
